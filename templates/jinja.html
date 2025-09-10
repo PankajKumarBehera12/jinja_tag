@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <h1 style="color: red;">This is the opretion of jinja printing tag</h1>
+            <h3>name = {{name}} and age = {{age}}</h3>
+        <hr>
+
+        <h1 style="color: red;">This is the opretion of jinja opretion tag</h1>
+            <h2 style="color: blue;">This is jinja if codition</h2>
+                <h2 style="color: blue;">Simple if </h2>
+                     {% if a > 5 %}
+                        <h3>{{a}} is greater then 5</h3>
+                {% endif %}
+        <hr>
+
+        <h2 style="color: blue;">Simple if-else condition </h2>
+            {% if a > b %}
+                <h3>This is in if block</h3>
+                <h3>{{a}} id greater then {{b}}</h3>
+            {% else %}
+                <h3>This is in else block</h3>
+                <h3>{{b}} is greater then {{a}}</h3>
+            {% endif %}
+
+        <hr>
+
+        <h2 style="color: blue;">This is elif condition</h2>
+            {% if d > e %}
+                <h3>This is in if block</h3>
+                <h3>{{d}} is greater then {{e}}</h3>
+            {% elif e > d %}
+                <h3> This is in elif block</h3>
+                <h3>{{e}} is greater then {{d}}</h3>
+            {% else %}
+                <h3>This is in else block</h3>
+                <h3>{{d}} and {{e}} are equal</h3>
+            {% endif %}
+
+        <hr>
+
+        <h2 style="color: blue;">This is a nested if condition</h2>
+            {% if a > b %}
+                {% if a > c %}
+                    <h3>This is in if block</h3>
+                    <h3>{{a}} is the highest number</h3>
+                {% else %}
+                    <h3>This is in if 1st else block</h3>
+                    <h3>{{c}} is the highest number</h3>
+                {% endif %}
+            {% else %}
+                {% if b > c %}
+                    <h3>This is in nested if block </h3>
+                    <h3>{{b}} is hightes number</h3>
+                {% else %}
+                    <h3>This is in nested-else block </h3>
+                    <h3>{{c}} is highest number</h3>
+                {% endif %}
+            {% endif %}
+
+        <hr>
+
+        <h1 style="color: red;">This is for loop</h1>
+            {% for ele in name%}
+                <h3>{{ele}}</h3>
+            {% endfor %}
+    </center>
+</body>
+</html>
